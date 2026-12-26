@@ -1,7 +1,6 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import { ArrowUpRight, Github, Linkedin, Mail, Download, Code2, BrainCircuit, Database, Cpu, ExternalLink, Menu, X, MapPin, GraduationCap, BriefcaseBusiness, Sparkles } from "lucide-react";
-import "./styles.css";
+import { ArrowUpRight, Mail, Download, Code2, BrainCircuit, Database, Cpu, Menu, X, MapPin, GraduationCap, BriefcaseBusiness, Sparkles } from "lucide-react";import "./styles.css";
 
 const profile = {
   name: "Abishek R",
@@ -115,7 +114,7 @@ function App() {
       </section>
 
       <section className="section contact-section" id="contact">
-        <div className="section-kicker">05 / CONTACT</div><div className="contact-panel"><div><div className="eyebrow"><span className="pulse"/> LET'S CONNECT</div><h2>Have an opportunity<br/>or an idea? <span className="gradient-text">Let's talk.</span></h2><p>I'm interested in connecting with teams working on software, AI, and data-driven products.</p></div><div className="contact-links"><a href={`mailto:${profile.email}`}><Mail/> <span>Email me</span><ArrowUpRight/></a><a href={profile.github} target="_blank" rel="noreferrer"><Github/> <span>GitHub</span><ArrowUpRight/></a><a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin/> <span>LinkedIn</span><ArrowUpRight/></a></div></div>
+        <div className="section-kicker">05 / CONTACT</div><div className="contact-panel"><div><div className="eyebrow"><span className="pulse"/> LET'S CONNECT</div><h2>Have an opportunity<br/>or an idea? <span className="gradient-text">Let's talk.</span></h2><p>I'm interested in connecting with teams working on software, AI, and data-driven products.</p></div><div className="contact-links"><a href={`mailto:${profile.email}`}><Mail/> <span>Email me</span><ArrowUpRight/></a><a href={profile.github} target="_blank" rel="noreferrer"><Code2/> <span>GitHub</span><ArrowUpRight/></a><a href={profile.linkedin} target="_blank" rel="noreferrer"><BriefcaseBusiness/> <span>LinkedIn</span><ArrowUpRight/></a></div></div>
       </section>
     </main>
     <footer className="footer"><a className="brand" href="#home"><span className="brand-mark">A.</span><span>ABISHEK<span className="muted">/PORTFOLIO</span></span></a><span>Designed & built with intention.</span><span>© {new Date().getFullYear()} Abishek R</span></footer>
