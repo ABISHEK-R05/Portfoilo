@@ -36,7 +36,7 @@ export const projects = [
     ],
     stack: ['Python', 'OpenCV', 'Haar Cascades', 'Computer Vision'],
     github: 'https://github.com/ABISHEK-R05/Drowsiness-detection',
-    liveUrl: '',
+    liveUrl: 'https://drowsiness-detection-web-demo.vercel.app/',
   },
   {
     id: 'hackrx-llm', title: 'HackRx LLM', type: 'Generative AI · Data Querying',
